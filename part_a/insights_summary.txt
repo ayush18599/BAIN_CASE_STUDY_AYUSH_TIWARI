@@ -1,0 +1,36 @@
+
+================================================================================
+PRUDENTIAL PLC 2022 - KEY INSIGHTS
+================================================================================
+
+INSIGHT 1: China Growth Outperforms While Hong Kong Struggles
+- CPL (China) NBP grew 10% YoY ($387m vs $352m) despite challenging conditions
+- Hong Kong NBP declined 48% ($384m vs $736m) due to Covid restrictions
+- China's Greater Bay Area cluster grew 72%, offsetting Shanghai softness
+- Visualization: insight1_segment_nbp.png
+
+INSIGHT 2: Bancassurance Channel Shows Strongest Growth
+- Bancassurance grew 9.1% YoY, outpacing all other channels
+- Agency channel grew only 2.4% despite higher margins (65% vs 43%)
+- Digital/Direct channel grew 3.2%, showing steady digital adoption
+- Visualization: insight2_channel_growth.png
+
+INSIGHT 3: Geographic Diversification Provides Resilience
+- SE Asian markets (Indonesia +5.6%, Malaysia +5.9%, Singapore +7.1%) offset HK decline
+- Hong Kong was the only market with negative growth (-14.3%)
+- Africa showed solid 7.1% growth, validating expansion strategy
+- Visualization: insight3_geographic_yoy.png
+
+INSIGHT 4: Volume vs Margin Trade-off Across Segments
+- Hong Kong maintains highest margin (74%) but lowest volume growth
+- Singapore achieves strong balance: 65% margin with 13% APE growth
+- Growth Markets have lowest margin (39%) but provide scale
+- Visualization: insight4_margin_volume.png
+
+INSIGHT 5: Operating Profit Resilience Despite NBP Decline
+- Adjusted Operating Profit grew 8% to $3,375m despite 14% NBP decline
+- Cost discipline: central expenses down 26%
+- IFRS profit impacted by market volatility (-53%)
+- Visualization: insight5_profitability.png
+
+================================================================================

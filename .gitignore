@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+
+# PDF file
+*.pdf
+
+# Vector store
+part_b/vector_store/
+vector_store/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model files
+part_c/finetuned_classifier/
+part_c/results/
+
+# Large data files
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.faiss
+*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
